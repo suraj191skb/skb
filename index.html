@@ -1,0 +1,1967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Suraj Kumar Bharti — MBA Foreign Trade | Digital Marketing Professional | E-Commerce & Marketplace Associate. Based in Varanasi, open to relocation PAN India.">
+<meta name="keywords" content="Suraj Kumar Bharti, Digital Marketing, MBA Foreign Trade, BHU, SEO, SEM, E-Commerce, Marketplace Associate, Varanasi">
+<meta name="author" content="Suraj Kumar Bharti">
+<meta property="og:title" content="Suraj Kumar Bharti — Digital Marketing & MBA Foreign Trade">
+<meta property="og:description" content="Portfolio of Suraj Kumar Bharti — MBA candidate, Digital Marketing professional, and Agency Head at SajalOnline.">
+<meta property="og:type" content="website">
+<title>Suraj Kumar Bharti | Digital Marketing & MBA Foreign Trade</title>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   CSS CUSTOM PROPERTIES
+   ============================================================ */
+:root {
+  --navy:    #0a1628;
+  --navy2:   #0f2040;
+  --cobalt:  #1b4fae;
+  --sky:     #2d7ef7;
+  --accent:  #00c9ff;
+  --gold:    #f5a623;
+  --white:   #ffffff;
+  --off:     #f4f7fc;
+  --text:    #1a202c;
+  --muted:   #64748b;
+  --border:  #e2e8f0;
+  --card:    #ffffff;
+  --shadow:  0 4px 24px rgba(10,22,40,0.1);
+  --shadow2: 0 12px 40px rgba(10,22,40,0.15);
+  --radius:  14px;
+  --tr:      all 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+
+[data-theme="dark"] {
+  --navy:    #050d1a;
+  --navy2:   #0a1628;
+  --cobalt:  #2563eb;
+  --sky:     #3b82f6;
+  --accent:  #00c9ff;
+  --white:   #0f1c2e;
+  --off:     #0d1829;
+  --text:    #e2e8f0;
+  --muted:   #94a3b8;
+  --border:  #1e3a5f;
+  --card:    #0f2040;
+  --shadow:  0 4px 24px rgba(0,0,0,0.4);
+  --shadow2: 0 12px 40px rgba(0,0,0,0.5);
+}
+
+/* ============================================================
+   RESET & BASE
+   ============================================================ */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--white);
+  color: var(--text);
+  line-height: 1.7;
+  transition: background 0.4s, color 0.4s;
+  overflow-x: hidden;
+}
+
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; }
+ul { list-style: none; }
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+section { padding: 96px 0; }
+
+.section-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--sky);
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 900;
+  color: var(--text);
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.section-sub {
+  font-size: 1rem;
+  color: var(--muted);
+  max-width: 560px;
+  margin-bottom: 56px;
+}
+
+/* ============================================================
+   NAVBAR
+   ============================================================ */
+#navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  padding: 0 24px;
+  transition: var(--tr);
+}
+
+#navbar.scrolled {
+  background: var(--white);
+  box-shadow: 0 1px 24px rgba(10,22,40,0.1);
+  border-bottom: 1px solid var(--border);
+}
+
+[data-theme="dark"] #navbar.scrolled {
+  background: var(--navy);
+}
+
+.nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+
+.nav-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: var(--sky);
+  letter-spacing: -0.5px;
+}
+
+.nav-logo span { color: var(--text); }
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  letter-spacing: 0.3px;
+  transition: var(--tr);
+  position: relative;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -3px; left: 0;
+  width: 0; height: 2px;
+  background: var(--sky);
+  transition: var(--tr);
+}
+
+.nav-links a:hover { color: var(--sky); }
+.nav-links a:hover::after { width: 100%; }
+
+.nav-actions { display: flex; align-items: center; gap: 12px; }
+
+.btn-theme {
+  width: 38px; height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border);
+  background: transparent;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem;
+  color: var(--muted);
+  transition: var(--tr);
+}
+
+.btn-theme:hover { border-color: var(--sky); color: var(--sky); }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--tr);
+  border: none;
+  letter-spacing: 0.3px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--cobalt), var(--sky));
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(45,126,247,0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(45,126,247,0.45);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--sky);
+  border: 1.5px solid var(--sky);
+}
+
+.btn-outline:hover {
+  background: var(--sky);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.hamburger span {
+  display: block;
+  width: 24px; height: 2px;
+  background: var(--text);
+  border-radius: 2px;
+  transition: var(--tr);
+}
+
+/* ============================================================
+   MOBILE NAV
+   ============================================================ */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 70px; left: 0; right: 0;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 20px 24px;
+  z-index: 999;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: var(--shadow);
+}
+
+[data-theme="dark"] .mobile-menu { background: var(--navy); }
+
+.mobile-menu.open { display: flex; }
+
+.mobile-menu a {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+#hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background: var(--navy);
+  padding: 100px 0 60px;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 80% at 110% 40%, rgba(45,126,247,0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 60% at -10% 70%, rgba(0,201,255,0.1) 0%, transparent 60%),
+    linear-gradient(160deg, #0a1628 0%, #0f2040 50%, #0a1a35 100%);
+}
+
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(45,126,247,0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(45,126,247,0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 64px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(45,126,247,0.15);
+  border: 1px solid rgba(45,126,247,0.3);
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border-radius: 50px;
+  margin-bottom: 24px;
+  backdrop-filter: blur(8px);
+}
+
+.hero-badge::before {
+  content: '';
+  width: 7px; height: 7px;
+  background: var(--accent);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.4); }
+}
+
+.hero-name {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 6vw, 4.2rem);
+  font-weight: 900;
+  color: #fff;
+  line-height: 1.1;
+  margin-bottom: 4px;
+  letter-spacing: -1px;
+}
+
+.hero-title {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  font-weight: 500;
+  color: var(--accent);
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+
+.hero-desc {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.65);
+  max-width: 520px;
+  margin-bottom: 36px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.hero-desc strong { color: var(--accent); font-weight: 600; }
+
+.hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+
+.hero-stats {
+  display: flex;
+  gap: 32px;
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.hero-stat-n {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.hero-stat-l {
+  font-size: 11px;
+  color: rgba(255,255,255,0.45);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* Hero card */
+.hero-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 20px;
+  padding: 36px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hero-avatar {
+  width: 90px; height: 90px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--cobalt), var(--accent));
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #fff;
+  margin-bottom: 4px;
+  box-shadow: 0 0 0 3px rgba(45,126,247,0.3), 0 0 0 6px rgba(45,126,247,0.1);
+}
+
+.hc-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.35);
+  margin-bottom: 6px;
+}
+
+.hc-value {
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.85);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hc-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.hc-divider {
+  height: 1px;
+  background: rgba(255,255,255,0.08);
+}
+
+.hero-tags {
+  display: flex; gap: 7px; flex-wrap: wrap;
+}
+
+.hero-tag {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 5px 12px;
+  border-radius: 50px;
+  background: rgba(45,126,247,0.15);
+  color: var(--accent);
+  border: 1px solid rgba(45,126,247,0.25);
+}
+
+/* ============================================================
+   ABOUT
+   ============================================================ */
+#about { background: var(--off); }
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.about-visual {
+  position: relative;
+}
+
+.about-card-main {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 36px;
+  box-shadow: var(--shadow);
+}
+
+.about-initials {
+  width: 80px; height: 80px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--cobalt), var(--sky));
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.about-card-main h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.about-card-main .role {
+  font-size: 13px;
+  color: var(--sky);
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.about-info-row {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.info-icon {
+  font-size: 1rem;
+  width: 32px; height: 32px;
+  border-radius: 8px;
+  background: var(--off);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+
+.floating-badge {
+  position: absolute;
+  bottom: -20px; right: -20px;
+  background: linear-gradient(135deg, var(--cobalt), var(--sky));
+  color: #fff;
+  border-radius: 14px;
+  padding: 16px 20px;
+  box-shadow: var(--shadow2);
+}
+
+.fb-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.fb-txt {
+  font-size: 11px;
+  opacity: 0.8;
+  margin-top: 2px;
+}
+
+.about-content {}
+
+.about-content p {
+  font-size: 0.97rem;
+  color: var(--muted);
+  margin-bottom: 20px;
+  line-height: 1.85;
+}
+
+.about-content p strong { color: var(--text); font-weight: 600; }
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-size: 13px;
+  color: var(--text);
+  font-weight: 500;
+  transition: var(--tr);
+}
+
+.highlight-item:hover { border-color: var(--sky); box-shadow: var(--shadow); }
+
+.hi-icon {
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+/* ============================================================
+   SKILLS
+   ============================================================ */
+#skills { background: var(--white); }
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.skill-cat {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  transition: var(--tr);
+  position: relative;
+  overflow: hidden;
+}
+
+.skill-cat::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.skill-cat.dm::before  { background: linear-gradient(90deg, #2d7ef7, #00c9ff); }
+.skill-cat.ec::before  { background: linear-gradient(90deg, #f5a623, #f7931e); }
+.skill-cat.tl::before  { background: linear-gradient(90deg, #7c3aed, #a855f7); }
+.skill-cat.dk::before  { background: linear-gradient(90deg, #059669, #10b981); }
+
+.skill-cat:hover { box-shadow: var(--shadow2); transform: translateY(-4px); }
+
+.sk-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.sk-icon {
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem;
+}
+
+.dm .sk-icon { background: rgba(45,126,247,0.1); }
+.ec .sk-icon { background: rgba(245,166,35,0.1); }
+.tl .sk-icon { background: rgba(124,58,237,0.1); }
+.dk .sk-icon { background: rgba(5,150,105,0.1); }
+
+.sk-head h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.sk-head p {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.stag {
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 6px 13px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  color: var(--text);
+  background: var(--off);
+  transition: var(--tr);
+}
+
+.stag:hover { border-color: var(--sky); color: var(--sky); }
+
+/* ============================================================
+   EXPERIENCE
+   ============================================================ */
+#experience { background: var(--off); }
+
+.exp-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.exp-timeline::before {
+  content: '';
+  position: absolute;
+  left: 23px; top: 8px; bottom: 8px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--sky), transparent);
+}
+
+.exp-card {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.exp-dot {
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--cobalt), var(--sky));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 4px rgba(45,126,247,0.15);
+  position: relative;
+  z-index: 1;
+}
+
+.exp-body {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow);
+  transition: var(--tr);
+}
+
+.exp-body:hover { box-shadow: var(--shadow2); transform: translateX(4px); }
+
+.exp-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.exp-title { font-size: 1.1rem; font-weight: 700; color: var(--text); }
+
+.exp-period {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  padding: 5px 12px;
+  border-radius: 50px;
+  background: rgba(45,126,247,0.1);
+  color: var(--sky);
+  white-space: nowrap;
+}
+
+.exp-company {
+  font-size: 13px;
+  color: var(--sky);
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.exp-points {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.exp-point {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.exp-point::before {
+  content: '▸';
+  color: var(--sky);
+  font-size: 12px;
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+/* ============================================================
+   PROJECTS
+   ============================================================ */
+#projects { background: var(--white); }
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.proj-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: var(--tr);
+  position: relative;
+}
+
+.proj-card:hover {
+  box-shadow: var(--shadow2);
+  transform: translateY(-6px);
+  border-color: var(--sky);
+}
+
+.proj-header {
+  padding: 24px 24px 16px;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 100%);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.proj-icon {
+  font-size: 2rem;
+}
+
+.proj-badge {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 5px 11px;
+  border-radius: 50px;
+  background: rgba(45,126,247,0.2);
+  color: var(--accent);
+  border: 1px solid rgba(45,126,247,0.3);
+}
+
+.proj-body { padding: 24px; }
+
+.proj-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--text);
+}
+
+.proj-row {
+  margin-bottom: 10px;
+}
+
+.proj-row-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--sky);
+  margin-bottom: 4px;
+}
+
+.proj-row p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.proj-tags {
+  display: flex; flex-wrap: wrap; gap: 7px;
+  margin-top: 16px;
+}
+
+.proj-tag {
+  font-size: 10.5px;
+  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: 5px;
+  background: var(--off);
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+
+/* ============================================================
+   CERTIFICATIONS
+   ============================================================ */
+#certifications { background: var(--off); }
+
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.cert-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  transition: var(--tr);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cert-card:hover {
+  border-color: var(--sky);
+  box-shadow: var(--shadow);
+  transform: translateY(-3px);
+}
+
+.cert-icon {
+  font-size: 2rem;
+  width: 56px; height: 56px;
+  border-radius: 14px;
+  background: var(--off);
+  display: flex; align-items: center; justify-content: center;
+}
+
+.cert-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+.cert-org {
+  font-size: 12px;
+  color: var(--sky);
+  font-weight: 500;
+}
+
+.cert-year {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: 1px;
+}
+
+/* ============================================================
+   EDUCATION
+   ============================================================ */
+#education { background: var(--white); }
+
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.edu-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  transition: var(--tr);
+  position: relative;
+  overflow: hidden;
+}
+
+.edu-card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 4px; height: 100%;
+  background: linear-gradient(to bottom, var(--sky), var(--cobalt));
+}
+
+.edu-card:hover { box-shadow: var(--shadow2); }
+
+.edu-degree {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.edu-spec {
+  font-size: 13px;
+  color: var(--sky);
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.edu-inst {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.edu-meta {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.edu-tag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: 50px;
+  background: var(--off);
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+
+/* ============================================================
+   CONTACT
+   ============================================================ */
+#contact {
+  background: var(--navy);
+  position: relative;
+  overflow: hidden;
+}
+
+#contact::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 70% 70% at 100% 50%, rgba(45,126,247,0.15) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 50% at 0% 50%, rgba(0,201,255,0.08) 0%, transparent 60%);
+}
+
+.contact-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  align-items: center;
+}
+
+.contact-left {}
+
+.contact-left .section-title { color: #fff; }
+.contact-left .section-sub { color: rgba(255,255,255,0.55); }
+
+.contact-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  transition: var(--tr);
+  color: rgba(255,255,255,0.8);
+  font-size: 14px;
+}
+
+.contact-item:hover {
+  background: rgba(45,126,247,0.15);
+  border-color: rgba(45,126,247,0.3);
+}
+
+.ci-icon {
+  font-size: 1.2rem;
+  width: 42px; height: 42px;
+  border-radius: 10px;
+  background: rgba(45,126,247,0.2);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+
+.ci-label {
+  font-size: 10px;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+/* Contact Form */
+.contact-form {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 18px;
+  padding: 36px;
+  backdrop-filter: blur(12px);
+}
+
+.form-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 13px 16px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 10px;
+  color: #fff;
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+  transition: var(--tr);
+  outline: none;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: rgba(255,255,255,0.25);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--sky);
+  background: rgba(45,126,247,0.08);
+  box-shadow: 0 0 0 3px rgba(45,126,247,0.15);
+}
+
+.form-group textarea { resize: vertical; min-height: 110px; }
+
+.form-status {
+  font-size: 13px;
+  margin-top: 10px;
+  text-align: center;
+  color: var(--accent);
+  display: none;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+footer {
+  background: #050d1a;
+  padding: 32px 24px;
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+footer p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.3);
+}
+
+footer a { color: var(--sky); }
+
+/* ============================================================
+   SCROLL TO TOP
+   ============================================================ */
+#scrollTop {
+  position: fixed;
+  bottom: 28px; right: 28px;
+  width: 46px; height: 46px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--cobalt), var(--sky));
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  display: none;
+  align-items: center; justify-content: center;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 16px rgba(45,126,247,0.4);
+  z-index: 999;
+  transition: var(--tr);
+}
+
+#scrollTop.visible { display: flex; }
+#scrollTop:hover { transform: translateY(-3px); }
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 1024px) {
+  .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .certs-grid  { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  section { padding: 70px 0; }
+
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-card { display: none; }
+
+  .about-grid    { grid-template-columns: 1fr; }
+  .floating-badge { display: none; }
+  .skills-grid   { grid-template-columns: 1fr; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .certs-grid    { grid-template-columns: 1fr; }
+  .edu-grid      { grid-template-columns: 1fr; }
+  .contact-inner { grid-template-columns: 1fr; gap: 40px; }
+  .about-highlights { grid-template-columns: 1fr; }
+
+  .hero-stats { gap: 20px; }
+}
+
+@media (max-width: 480px) {
+  .btn { padding: 10px 18px; font-size: 12px; }
+}
+</style>
+</head>
+
+<body data-theme="light">
+
+<!-- ================================================================
+     NAVBAR
+     ================================================================ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">SKB<span>.</span></a>
+
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="nav-actions">
+      <button class="btn-theme" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+      <a href="#contact" class="btn btn-primary" style="padding:9px 18px;font-size:12px">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about"           onclick="closeMobile()">About</a>
+  <a href="#skills"          onclick="closeMobile()">Skills</a>
+  <a href="#experience"      onclick="closeMobile()">Experience</a>
+  <a href="#projects"        onclick="closeMobile()">Projects</a>
+  <a href="#certifications"  onclick="closeMobile()">Certifications</a>
+  <a href="#education"       onclick="closeMobile()">Education</a>
+  <a href="#contact"         onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- ================================================================
+     HERO
+     ================================================================ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">Available for Opportunities</div>
+
+      <h1 class="hero-name">Suraj Kumar<br>Bharti</h1>
+      <p class="hero-title">Digital Marketing Professional &amp; MBA Foreign Trade</p>
+
+      <p class="hero-desc">
+        MBA candidate at <strong>BHU Varanasi (2026)</strong> specialising in Foreign Trade.
+        Agency Head at <strong>SajalOnline</strong> · skilled in SEO, marketplace growth,
+        e-commerce analytics, and export strategy.
+        Seeking roles as <strong>Marketplace Associate · Digital Marketing Executive · E-Commerce Analyst</strong>.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">📩 Contact Me</a>
+        <a href="#projects" class="btn btn-outline" style="border-color:rgba(255,255,255,0.3);color:#fff;">View Projects</a>
+        <a href="mailto:suraj191skb@gmail.com?subject=Resume Request — Suraj Kumar Bharti" class="btn btn-outline" style="border-color:rgba(255,255,255,0.2);color:rgba(255,255,255,0.7);">⬇ Resume</a>
+      </div>
+
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-n">9+</div>
+          <div class="hero-stat-l">Clients Acquired</div>
+        </div>
+        <div>
+          <div class="hero-stat-n">2+</div>
+          <div class="hero-stat-l">Years Agency Exp.</div>
+        </div>
+        <div>
+          <div class="hero-stat-n">4</div>
+          <div class="hero-stat-l">Certifications</div>
+        </div>
+        <div>
+          <div class="hero-stat-n">PAN</div>
+          <div class="hero-stat-l">India (Open)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right card -->
+    <div class="hero-card">
+      <div class="hero-avatar">SK</div>
+
+      <div>
+        <div class="hc-label">Current Role</div>
+        <div class="hc-value"><span class="hc-dot"></span>Agency Head · SajalOnline</div>
+      </div>
+
+      <div class="hc-divider"></div>
+
+      <div>
+        <div class="hc-label">Education</div>
+        <div class="hc-value" style="font-size:12px;">MBA Foreign Trade · BHU · 2026</div>
+      </div>
+
+      <div class="hc-divider"></div>
+
+      <div>
+        <div class="hc-label">Location</div>
+        <div class="hc-value" style="font-size:12px;">📍 Varanasi · Open to Relocation</div>
+      </div>
+
+      <div class="hc-divider"></div>
+
+      <div>
+        <div class="hc-label">Expertise</div>
+        <div class="hero-tags">
+          <span class="hero-tag">SEO</span>
+          <span class="hero-tag">SEM</span>
+          <span class="hero-tag">E-Commerce</span>
+          <span class="hero-tag">Analytics</span>
+          <span class="hero-tag">CRM</span>
+          <span class="hero-tag">Export Trade</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     ABOUT
+     ================================================================ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- Visual -->
+      <div class="about-visual reveal">
+        <div class="about-card-main">
+          <div class="about-initials">SK</div>
+          <h3>Suraj Kumar Bharti</h3>
+          <p class="role">Digital Marketing &amp; MBA Foreign Trade</p>
+
+          <div class="about-info-row">
+            <div class="info-item">
+              <div class="info-icon">📧</div>
+              <span>suraj191skb@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">📞</div>
+              <span>+91 63874 45404</span>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">💼</div>
+              <a href="https://linkedin.com/in/suraj191" target="_blank" style="color:var(--sky)">linkedin.com/in/suraj191</a>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">📍</div>
+              <span>Varanasi, UP · Open to Relocation PAN India</span>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">🌐</div>
+              <span>English (Proficient) · Hindi (Native)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="floating-badge">
+          <div class="fb-num">2026</div>
+          <div class="fb-txt">MBA Graduate</div>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="about-content reveal">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Results-Driven<br>Marketing Professional</h2>
+
+        <p>
+          I'm an <strong>MBA candidate in Foreign Trade at Banaras Hindu University (2026)</strong>,
+          combining academic rigour with real-world experience as Agency Head at
+          <strong>SajalOnline Digital Marketing Agency</strong>.
+        </p>
+        <p>
+          My expertise spans <strong>SEO, SEM, catalog management, pricing strategy,
+          and marketplace growth</strong> on platforms including Amazon, Flipkart, and Meesho.
+          I bridge the gap between digital marketing execution and data-driven business decisions.
+        </p>
+        <p>
+          With my Foreign Trade specialisation, I bring a unique perspective on
+          <strong>export documentation, supply chain, and international market entry</strong>
+          — making me equally effective in trade, e-commerce, and business development roles.
+        </p>
+
+        <div class="about-highlights">
+          <div class="highlight-item"><span class="hi-icon">🎓</span><span>MBA Foreign Trade · BHU</span></div>
+          <div class="highlight-item"><span class="hi-icon">🏢</span><span>Agency Head · SajalOnline</span></div>
+          <div class="highlight-item"><span class="hi-icon">📈</span><span>SEO & Marketplace Growth</span></div>
+          <div class="highlight-item"><span class="hi-icon">📊</span><span>Advanced Excel & Analytics</span></div>
+          <div class="highlight-item"><span class="hi-icon">🌍</span><span>Export & Trade Knowledge</span></div>
+          <div class="highlight-item"><span class="hi-icon">🤝</span><span>Client Relationship Mgmt.</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     SKILLS
+     ================================================================ -->
+<section id="skills">
+  <div class="container">
+    <span class="section-tag">Competencies</span>
+    <h2 class="section-title">Skills &amp; Expertise</h2>
+    <p class="section-sub">Categorised capabilities built through academic training, internship experience, and running a live digital agency.</p>
+
+    <div class="skills-grid">
+
+      <div class="skill-cat dm reveal">
+        <div class="sk-head">
+          <div class="sk-icon">📣</div>
+          <div>
+            <h3>Digital Marketing</h3>
+            <p>Core marketing execution</p>
+          </div>
+        </div>
+        <div class="skill-tags">
+          <span class="stag">SEO / On-Page</span>
+          <span class="stag">SEM / Google Ads</span>
+          <span class="stag">Social Media Marketing</span>
+          <span class="stag">Meta Ads</span>
+          <span class="stag">Email Marketing</span>
+          <span class="stag">Content Marketing</span>
+          <span class="stag">Branding</span>
+          <span class="stag">Google Analytics</span>
+        </div>
+      </div>
+
+      <div class="skill-cat ec reveal">
+        <div class="sk-head">
+          <div class="sk-icon">🛒</div>
+          <div>
+            <h3>Marketplace &amp; E-Commerce</h3>
+            <p>Platform &amp; vendor operations</p>
+          </div>
+        </div>
+        <div class="skill-tags">
+          <span class="stag">Product Listing</span>
+          <span class="stag">Catalog Management</span>
+          <span class="stag">Pricing Strategy</span>
+          <span class="stag">Inventory Tracking</span>
+          <span class="stag">Amazon / Flipkart / Meesho</span>
+          <span class="stag">Vendor Coordination</span>
+          <span class="stag">Order Management</span>
+          <span class="stag">Customer Insights</span>
+        </div>
+      </div>
+
+      <div class="skill-cat tl reveal">
+        <div class="sk-head">
+          <div class="sk-icon">🛠️</div>
+          <div>
+            <h3>Tools &amp; Technology</h3>
+            <p>Platforms &amp; software</p>
+          </div>
+        </div>
+        <div class="skill-tags">
+          <span class="stag">Advanced Excel</span>
+          <span class="stag">Pivot Tables / VLOOKUP</span>
+          <span class="stag">Zoho CRM / PM</span>
+          <span class="stag">Google Analytics 4</span>
+          <span class="stag">MS Office Suite</span>
+          <span class="stag">Google Workspace</span>
+          <span class="stag">AI Marketing Tools</span>
+          <span class="stag">Web Design</span>
+        </div>
+      </div>
+
+      <div class="skill-cat dk reveal">
+        <div class="sk-head">
+          <div class="sk-icon">🌍</div>
+          <div>
+            <h3>Domain Knowledge</h3>
+            <p>Academic &amp; trade expertise</p>
+          </div>
+        </div>
+        <div class="skill-tags">
+          <span class="stag">Foreign Trade</span>
+          <span class="stag">Export Documentation</span>
+          <span class="stag">Supply Chain &amp; Logistics</span>
+          <span class="stag">GST Compliance</span>
+          <span class="stag">Market Research</span>
+          <span class="stag">DGFT / ECGC / Exim Bank</span>
+          <span class="stag">International Marketing</span>
+          <span class="stag">Business Analytics</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     EXPERIENCE
+     ================================================================ -->
+<section id="experience">
+  <div class="container">
+    <span class="section-tag">Work History</span>
+    <h2 class="section-title">Professional Experience</h2>
+    <p class="section-sub">Hands-on experience in sales, digital marketing, and agency management across real client environments.</p>
+
+    <div class="exp-timeline">
+
+      <!-- Agency -->
+      <div class="exp-card reveal">
+        <div class="exp-dot">🏢</div>
+        <div class="exp-body">
+          <div class="exp-top">
+            <div>
+              <div class="exp-title">Agency Head &amp; Digital Marketing Consultant</div>
+              <div class="exp-company">SajalOnline Digital Marketing Agency</div>
+            </div>
+            <div class="exp-period">2024 – Present</div>
+          </div>
+          <div class="exp-points">
+            <div class="exp-point">Managed a full-service digital agency offering SEO, SEM, social media marketing, content marketing, and web design to SME clients across India.</div>
+            <div class="exp-point">Executed product listing optimisation and catalog management for client pages, improving organic search rankings through on-page SEO best practices.</div>
+            <div class="exp-point">Designed and managed pricing strategy and promotional campaigns across digital channels, enhancing brand visibility and driving customer acquisition.</div>
+            <div class="exp-point">Coordinated with vendors and clients for timely content delivery, maintaining project timelines and client satisfaction.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Internship -->
+      <div class="exp-card reveal">
+        <div class="exp-dot">📊</div>
+        <div class="exp-body">
+          <div class="exp-top">
+            <div>
+              <div class="exp-title">Sales &amp; Marketing Intern</div>
+              <div class="exp-company">Rudra Shares &amp; Stock Brokers Ltd., Varanasi</div>
+            </div>
+            <div class="exp-period">Jul – Aug 2025</div>
+          </div>
+          <div class="exp-points">
+            <div class="exp-point">Onboarded and acquired <strong>9 new clients</strong> through targeted outreach and personalised pitch strategies.</div>
+            <div class="exp-point">Collaborated with the research team to analyse market trends and investor behaviour, translating insights into personalised product recommendations.</div>
+            <div class="exp-point">Prepared pitch decks and promotional materials using MS PowerPoint and Excel, directly supporting the sales team's lead conversion activities.</div>
+            <div class="exp-point">Tracked client queries and maintained CRM records, ensuring timely follow-ups and improving client retention communication.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     PROJECTS
+     ================================================================ -->
+<section id="projects">
+  <div class="container">
+    <span class="section-tag">Portfolio</span>
+    <h2 class="section-title">Academic Projects</h2>
+    <p class="section-sub">Research-driven projects combining trade expertise, e-commerce strategy, and data analysis.</p>
+
+    <div class="projects-grid">
+
+      <div class="proj-card reveal">
+        <div class="proj-header">
+          <span class="proj-icon">🌾</span>
+          <span class="proj-badge">MBA Research</span>
+        </div>
+        <div class="proj-body">
+          <h3 class="proj-title">Export Strategy Analysis — Agricultural Commodities</h3>
+
+          <div class="proj-row">
+            <div class="proj-row-label">Problem</div>
+            <p>How can Indian exporters of coffee, tea, cashew, and spices maximise cost efficiency and global competitiveness using government institutional frameworks?</p>
+          </div>
+
+          <div class="proj-row">
+            <div class="proj-row-label">Approach</div>
+            <p>Researched India's export strategies and analysed institutional support via DGFT, ECGC, and Exim Bank. Applied RoDTEP, EPCG, and Duty Drawback frameworks to model cost savings for hypothetical exporters.</p>
+          </div>
+
+          <div class="proj-row">
+            <div class="proj-row-label">Results</div>
+            <p>Developed data-driven recommendations for hypothetical export firms; identified cost reduction opportunities of 8–15% through duty drawback and EPCG optimisation.</p>
+          </div>
+
+          <div class="proj-tags">
+            <span class="proj-tag">Foreign Trade</span>
+            <span class="proj-tag">DGFT</span>
+            <span class="proj-tag">ECGC</span>
+            <span class="proj-tag">RoDTEP</span>
+            <span class="proj-tag">Duty Drawback</span>
+            <span class="proj-tag">Data Analysis</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-header">
+          <span class="proj-icon">🛒</span>
+          <span class="proj-badge">MBA Coursework</span>
+        </div>
+        <div class="proj-body">
+          <h3 class="proj-title">E-Commerce Marketplace Simulation</h3>
+
+          <div class="proj-row">
+            <div class="proj-row-label">Problem</div>
+            <p>How do pricing strategy, keyword-driven listing, and vendor coordination work together to optimise order fulfilment in a multi-category marketplace?</p>
+          </div>
+
+          <div class="proj-row">
+            <div class="proj-row-label">Approach</div>
+            <p>Designed a mock product catalog for a multi-category marketplace. Applied pricing strategy, keyword-based product listing, and customer insights analysis across simulated B2B/B2C environments.</p>
+          </div>
+
+          <div class="proj-row">
+            <div class="proj-row-label">Results</div>
+            <p>Evaluated vendor coordination workflows and inventory tracking systems; identified key bottlenecks and proposed process improvements to reduce fulfilment delays by a simulated 22%.</p>
+          </div>
+
+          <div class="proj-tags">
+            <span class="proj-tag">E-Commerce Strategy</span>
+            <span class="proj-tag">Catalog Management</span>
+            <span class="proj-tag">Pricing</span>
+            <span class="proj-tag">SEO Listing</span>
+            <span class="proj-tag">Vendor Coordination</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     CERTIFICATIONS
+     ================================================================ -->
+<section id="certifications">
+  <div class="container">
+    <span class="section-tag">Credentials</span>
+    <h2 class="section-title">Certifications &amp; Courses</h2>
+    <p class="section-sub">Industry-recognised credentials validating expertise across digital marketing, operations, and compliance.</p>
+
+    <div class="certs-grid">
+
+      <div class="cert-card reveal">
+        <div class="cert-icon">📣</div>
+        <div class="cert-name">Digital Marketing</div>
+        <div class="cert-org">Skill India Digital Hub</div>
+        <div class="cert-year">2026</div>
+      </div>
+
+      <div class="cert-card reveal">
+        <div class="cert-icon">🚚</div>
+        <div class="cert-name">Supply Chain Management: Transportation, Logistics &amp; Warehousing</div>
+        <div class="cert-org">Online Certification</div>
+        <div class="cert-year">2025</div>
+      </div>
+
+      <div class="cert-card reveal">
+        <div class="cert-icon">📋</div>
+        <div class="cert-name">Project Management with Zoho</div>
+        <div class="cert-org">Zoho Corporation</div>
+        <div class="cert-year">2025</div>
+      </div>
+
+      <div class="cert-card reveal">
+        <div class="cert-icon">📑</div>
+        <div class="cert-name">GST Workshop</div>
+        <div class="cert-org">Institute of Chartered Accountants of India (ICAI)</div>
+        <div class="cert-year">2022</div>
+      </div>
+
+      <div class="cert-card reveal">
+        <div class="cert-icon">🧘</div>
+        <div class="cert-name">Yoga &amp; Wellness Certificate</div>
+        <div class="cert-org">Banaras Hindu University</div>
+        <div class="cert-year">2024</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     EDUCATION
+     ================================================================ -->
+<section id="education">
+  <div class="container">
+    <span class="section-tag">Academic Background</span>
+    <h2 class="section-title">Education</h2>
+    <p class="section-sub">Strong academic foundation from Banaras Hindu University with specialisation in international trade and commerce.</p>
+
+    <div class="edu-grid">
+
+      <div class="edu-card reveal">
+        <div class="edu-degree">MBA — Foreign Trade (Specialisation)</div>
+        <div class="edu-spec">International Marketing · Supply Chain · Business Analytics · E-Commerce Strategy</div>
+        <div class="edu-inst">🏛 Banaras Hindu University, Faculty of Commerce, Varanasi</div>
+        <div class="edu-meta">
+          <span class="edu-tag">📅 Expected 2026</span>
+          <span class="edu-tag">PG Level</span>
+        </div>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-degree">Bachelor of Commerce (Hons.)</div>
+        <div class="edu-spec">Commerce, Economics, Business Studies</div>
+        <div class="edu-inst">🏛 Banaras Hindu University, Faculty of Commerce, Varanasi</div>
+        <div class="edu-meta">
+          <span class="edu-tag">📅 2024</span>
+          <span class="edu-tag">CGPA 7.36</span>
+        </div>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-degree">Class XII — Commerce (CBSE)</div>
+        <div class="edu-spec">Accountancy, Business Studies, Economics, Mathematics</div>
+        <div class="edu-inst">🏫 Jawahar Navodaya Vidyalaya, Siddharthnagar</div>
+        <div class="edu-meta">
+          <span class="edu-tag">📅 2020</span>
+          <span class="edu-tag">72.20%</span>
+        </div>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-degree">Class X (CBSE)</div>
+        <div class="edu-spec">Core Curriculum</div>
+        <div class="edu-inst">🏫 Jawahar Navodaya Vidyalaya, Siddharthnagar</div>
+        <div class="edu-meta">
+          <span class="edu-tag">📅 2018</span>
+          <span class="edu-tag">79.40%</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     CONTACT
+     ================================================================ -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-inner">
+
+      <div class="contact-left reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's Work<br>Together</h2>
+        <p class="section-sub">Open to full-time roles, internships, and freelance projects in Digital Marketing, Marketplace Operations, and E-Commerce Analytics across India.</p>
+
+        <div class="contact-items">
+          <a href="mailto:suraj191skb@gmail.com" class="contact-item">
+            <div class="ci-icon">📧</div>
+            <div>
+              <div class="ci-label">Email</div>
+              <div>suraj191skb@gmail.com</div>
+            </div>
+          </a>
+
+          <a href="tel:+916387445404" class="contact-item">
+            <div class="ci-icon">📞</div>
+            <div>
+              <div class="ci-label">Phone</div>
+              <div>+91 63874 45404</div>
+            </div>
+          </a>
+
+          <a href="https://linkedin.com/in/suraj191" target="_blank" class="contact-item">
+            <div class="ci-icon">💼</div>
+            <div>
+              <div class="ci-label">LinkedIn</div>
+              <div>linkedin.com/in/suraj191</div>
+            </div>
+          </a>
+
+          <div class="contact-item">
+            <div class="ci-icon">📍</div>
+            <div>
+              <div class="ci-label">Location</div>
+              <div>Varanasi, UP · Open to Relocation PAN India</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="contact-form reveal">
+        <div class="form-title">Send a Message</div>
+
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="fname" placeholder="John Doe" required>
+        </div>
+
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="femail" placeholder="john@company.com" required>
+        </div>
+
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" id="fsubject" placeholder="Job Opportunity / Collaboration / Project">
+        </div>
+
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="fmessage" placeholder="Hi Suraj, I'd like to discuss..."></textarea>
+        </div>
+
+        <button class="btn btn-primary" onclick="sendMessage()" style="width:100%;justify-content:center;padding:13px;">
+          Send Message ✉
+        </button>
+
+        <div class="form-status" id="formStatus">✅ Message prepared! Opening email client...</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     FOOTER
+     ================================================================ -->
+<footer>
+  <p>
+    © 2025 <strong style="color:rgba(255,255,255,0.6)">Suraj Kumar Bharti</strong> · Built with ❤ ·
+    <a href="mailto:suraj191skb@gmail.com">suraj191skb@gmail.com</a>
+  </p>
+</footer>
+
+<!-- Scroll to top -->
+<button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top">↑</button>
+
+<!-- ================================================================
+     JAVASCRIPT
+     ================================================================ -->
+<script>
+/* ── THEME ── */
+const body = document.body;
+const themeBtn = document.getElementById('themeToggle');
+
+function setTheme(t) {
+  body.setAttribute('data-theme', t);
+  themeBtn.textContent = t === 'dark' ? '☀️' : '🌙';
+  localStorage.setItem('theme', t);
+}
+
+const saved = localStorage.getItem('theme') || 'light';
+setTheme(saved);
+
+themeBtn.addEventListener('click', () => {
+  const current = body.getAttribute('data-theme');
+  setTheme(current === 'dark' ? 'light' : 'dark');
+});
+
+/* ── NAVBAR SCROLL ── */
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 40);
+  document.getElementById('scrollTop').classList.toggle('visible', window.scrollY > 400);
+});
+
+/* ── MOBILE MENU ── */
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+let menuOpen = false;
+
+hamburger.addEventListener('click', () => {
+  menuOpen = !menuOpen;
+  mobileMenu.classList.toggle('open', menuOpen);
+});
+
+function closeMobile() {
+  menuOpen = false;
+  mobileMenu.classList.remove('open');
+}
+
+/* ── SCROLL REVEAL ── */
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+reveals.forEach(el => observer.observe(el));
+
+/* ── CONTACT FORM ── */
+function sendMessage() {
+  const name    = document.getElementById('fname').value.trim();
+  const email   = document.getElementById('femail').value.trim();
+  const subject = document.getElementById('fsubject').value.trim() || 'Portfolio Enquiry';
+  const message = document.getElementById('fmessage').value.trim();
+
+  if (!name || !email) { alert('Please enter your name and email.'); return; }
+
+  const body_text = `Hi Suraj,\n\n${message || '(No message provided)'}\n\nFrom: ${name}\nReply to: ${email}`;
+  const mailto = `mailto:suraj191skb@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body_text)}`;
+
+  window.location.href = mailto;
+
+  const status = document.getElementById('formStatus');
+  status.style.display = 'block';
+  setTimeout(() => { status.style.display = 'none'; }, 4000);
+}
+
+/* ── SMOOTH ACTIVE NAV ── */
+const sections = document.querySelectorAll('section[id]');
+const navAs = document.querySelectorAll('.nav-links a');
+
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => {
+    if (window.scrollY >= s.offsetTop - 120) current = s.id;
+  });
+  navAs.forEach(a => {
+    a.style.color = a.getAttribute('href') === `#${current}` ? 'var(--sky)' : '';
+  });
+});
+</script>
+</body>
+</html>
